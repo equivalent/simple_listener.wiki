@@ -1,7 +1,7 @@
 
 # example 1: Rails
 
-```
+```ruby
 app/models/concerns/generic_listener_concern.rb
 module GenericListenerConcern
   extend ActiveSupport::Concern
@@ -30,7 +30,7 @@ module GenericListenerConcern
 end
 ```
 
-```
+```ruby
 # app/models/membership.rb
 class Membership < ActiveRecord::Base
   include SimpleListener
@@ -38,7 +38,7 @@ class Membership < ActiveRecord::Base
 end
 ```
 
-```
+```ruby
 # app/listeners/last_moderator_listener.rb
 class LastModeratorListener
   def initialize(current_user)
@@ -52,7 +52,7 @@ class LastModeratorListener
 end
 ```
 
-```
+```ruby
 # app/controllers/memberships_controller.rb
 class MembershipsController < ApplicationController
   # ...
